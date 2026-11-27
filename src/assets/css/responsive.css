@@ -1,0 +1,382 @@
+
+@media (max-width: 991px) {
+   .site-header .navbar-collapse {
+      background: #FFFFFF;
+      padding: 16px;
+      margin-top: 15px;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      border: 1px solid var(--color-light);
+   }
+
+   .site-header .navbar-nav {
+      gap: 4px !important;
+   }
+
+   .site-header .nav-link {
+      flex-direction: row !important;
+      justify-content: space-between !important;
+      align-items: center !important;
+      padding: 8px 12px !important;
+      border-radius: 8px;
+      font-size: 15px;
+      color: var(--color-dark) !important;
+   }
+
+   .site-header .nav-link:hover,
+   .site-header .nav-link.active {
+      background-color: var(--bg-light);
+   }
+
+   .site-header .active-dot {
+      margin-top: 0 !important;
+   }
+
+   .navbar-actions{
+      padding-top: 0px !important;
+   }
+
+   .hero-section {
+      padding: 25px 0;
+   }
+
+   .hero-main-row {
+      padding-bottom: 45px;
+   }
+
+   .hero-title {
+      letter-spacing: -1px;
+         display: flex;
+      font-size: 34px;
+      margin-bottom: 10px;
+
+   }
+
+   .hero-description {
+      font-size: 15px;
+      line-height: 24px;
+      margin-bottom: 12px;
+   }
+
+   .floating-card {
+      position: static;
+      margin-top: 15px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+   }
+
+   .hero-image-wrapper {
+      display: flex;
+      flex-direction: column;
+   }
+
+   .status-card {
+      order: 2;
+   }
+
+   .quality-card {
+      order: 3;
+   }
+
+   .stat-col {
+      border-left: none;
+      border-top: 2px solid #E2E4DC;
+      padding: 16px;
+   }
+
+   .hero-stats-wrapper .row > .stat-col:first-child {
+      border-top: 2px solid #8CE024;
+      border-left: none;
+   }
+
+   .hero-stats-wrapper .row > .stat-col:first-child{
+      border-top: 0px;
+   }
+
+   .hero-stats-wrapper .row>.stat-col:nth-child(2){
+      border-left: 0px;
+   }
+
+   .hero-stats-wrapper .row>.stat-col{
+      border-left: 0px;
+   }
+
+   .hero-stats-wrapper{
+      padding: 20px 0;
+   }
+
+      .why-torvix-section {
+      padding: 30px 0;
+   }
+
+   .why-title {
+      font-size: 36px;
+      letter-spacing: -0.8px;
+   }
+
+   .why-subtitle {
+      font-size: 15px;
+      line-height: 24px;
+   }
+
+   .video-player-bar {
+      padding: 15px 16px 12px;
+   }
+
+   .video-spec-badge {
+      top: 14px;
+      left: 14px;
+      padding: 5px 10px;
+   }
+
+      .process-section {
+      padding: 20px 0;
+   }
+
+   .process-main-title {
+      font-size: 34px;
+      line-height: normal;
+   }
+
+   .process-step-heading {
+      font-size: 24px;
+      line-height: normal;
+   }
+
+   .process-showcase-card {
+      padding: 16px !important;
+   }
+
+   .stepper-connecting-line {
+      left: 20px;
+      right: 20px;
+   }
+
+      .cta-banner-section {
+      padding: 20px 0;
+   }
+
+   .cta-card-heading {
+      font-size: 28px;
+   }
+
+   .cta-card-subtext {
+      font-size: 14px;
+      line-height: 22px;
+   }
+
+   .btn-cta-lime {
+      width: 100%;
+   }
+
+      .solutions-section {
+      padding: 30px 0;
+   }
+
+   .solutions-main-title {
+      font-size: 32px;
+   }
+
+   .featured-solution-heading {
+      font-size: 22px;
+   }
+
+   .solution-img-wrapper {
+      min-height: 280px;
+   }
+
+   .btn-discover-delivery,
+   .btn-speak-team {
+      width: 100%;
+   }
+
+   .solution-card{
+      padding: 16px;
+   }
+
+   .process-step-desc{
+      margin-bottom: 10px;
+   }
+
+   .badges-box{
+      display: inline-flex !important;
+      padding: 8px;
+   }
+
+   .why-feature-card{
+      padding: 16px;
+   }
+
+   .cta-dark-card{
+      padding: 24px;
+   }
+
+
+      .about-torvix-section {
+      padding: 20px 0;
+   }
+
+   .about-main-title {
+      font-size: 32px;
+   }
+
+   .mission-title {
+      font-size: 24px;
+      line-height: normal;
+   }
+
+   .fleet-infra-heading {
+      font-size: 24px;
+      line-height: normal;
+   }
+
+   .fleet-infra-overlay{
+      padding: 16px !important;
+   }
+
+   .fleet-infra-card {
+      min-height: 440px;
+   }
+
+   .fleet-infra-bg-img {
+      min-height: 440px;
+   }
+
+
+
+   .hero-title-highlight::before{
+      top: 0;
+      height: 32px;
+   }
+
+   .hero-badge{
+      margin-bottom: 12px;
+   }
+
+      .login-form-card {
+      padding: 24px 18px;
+   }
+
+   .login-heading {
+      font-size: 26px;
+   }
+
+      .dashboard-header .navbar-collapse {
+      background: #FFFFFF;
+      padding: 18px;
+      margin-top: 12px;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      border: 1px solid var(--color-light);
+   }
+
+   .dashboard-nav-pill {
+      flex-direction: column;
+      width: 100%;
+   }
+
+   .dash-nav-link {
+      padding: 10px 14px;
+   }
+
+
+}
+
+
+@media (max-width: 768px) {
+   .site-footer {
+      padding-top: 30px;
+      padding-bottom: 20px;
+   }
+
+   .footer-bottom {
+      padding-top: 0px;
+   }
+
+   .footer-legal-links {
+      flex-direction: column !important;
+      align-items: center;
+      gap: 10px !important;
+   }
+
+   .thm-lg-btn{
+      padding: 12px 16px;
+      font-size: 14px;
+   }
+}
+
+@media (max-width: 576px) {
+   .hero-title {
+      font-size: 28px;
+      
+
+   }
+
+   .hero-cta-group {
+      flex-direction: column;
+      align-items: stretch !important;
+   }
+
+   .btn-hero-primary,
+   .btn-hero-secondary {
+      width: 100%;
+   }
+
+   .hero-features-row {
+      /* flex-direction: column; */
+      align-items: stretch !important;
+   }
+
+   .feature-pill {
+      justify-content: center;
+   }
+
+   .why-title {
+      font-size: 28px;
+      line-height: normal;
+      margin-bottom: 10px !important;
+   }
+
+
+   .documentary-tag {
+      font-size: 10px;
+      line-height: 16px;
+      margin-bottom: 12px;
+   }
+
+   .precision-badge {
+      width: 100%;
+      justify-content: space-between;
+   }
+
+   .process-main-title {
+      font-size: 28px;
+   }
+
+   .process-badges-container {
+      width: 100%;
+      flex-direction: column;
+      align-items: flex-start !important;
+      gap: 10px !important;
+   }
+
+      .about-main-title {
+      font-size: 28px;
+   }
+
+   .depots-connected-badge {
+      width: 100%;
+      justify-content: center;
+   }
+
+      .auth-tab-btn {
+      font-size: 12px;
+      padding: 8px 6px;
+   }
+
+   .bowser-img-box {
+      height: 190px;
+   }
+}
+
+
+
